@@ -1,0 +1,59 @@
+:root { --accent: #00B16A; --dark: #303030; }
+
+.home { display: flex; height: 100vh; }
+
+/* sidebar */
+.sideBar { display: flex; flex-direction: column; width: 380px; min-width: 380px; background: #FBFBFB; overflow-y: auto; }
+.nav { display: flex; justify-content: space-between; align-items: center; background: var(--dark); height: 66px; flex-shrink: 0; }
+.logo { font-family: Raleway, sans-serif; font-weight: bold; font-size: 18px; padding-left: 20px; color: white; margin: 0; white-space: nowrap; }
+.navEl { padding-right: 20px; color: white; text-decoration: none; font-size: 16px; }
+.navEl:hover { color: var(--accent); }
+
+.landmarkJump { padding: 16px 20px; border-bottom: 1px solid #ddd; }
+.landmarkJump label { display: block; font-size: 14px; margin-bottom: 6px; color: #555; }
+.landmarkRow { display: flex; gap: 8px; }
+.landmarkRow select { flex: 1; padding: 8px; font-size: 15px; }
+
+.smallButton { background: var(--accent); color: white; border: none; border-radius: 4px; padding: 8px 16px; font-size: 15px; cursor: pointer; }
+.smallButton:disabled { background: #bbb; cursor: default; }
+.linkButton { background: none; border: none; color: #666; text-decoration: underline; cursor: pointer; font-size: 14px; padding: 12px 20px; }
+
+/* pin list */
+.pinsHeading { margin: 16px 20px 8px; font-family: Raleway, sans-serif; }
+.empty { margin: 8px 20px; color: #777; }
+.pinListItem { display: flex; align-items: center; gap: 14px; padding: 12px 20px; border-bottom: 1px solid #e3e3e3; cursor: pointer; border-left: 4px solid transparent; }
+.pinListItem.highlighted { border-left-color: var(--accent); background: #f1fbf6; }
+.circle { border-radius: 50%; width: 36px; height: 36px; flex-shrink: 0; }
+.pinType { font-weight: bold; font-size: 15px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.description { font-size: 14px; line-height: 19px; color: #444; margin-top: 2px; }
+.badge { font-size: 11px; font-weight: normal; background: #eee; color: #666; border-radius: 10px; padding: 1px 8px; }
+
+/* map */
+.map { position: relative; flex: 1; min-width: 0; }
+.leafletMap { height: 100%; width: 100%; }
+.locate { position: absolute; top: 12px; right: 12px; z-index: 1000; background: white; border: 2px solid rgba(0,0,0,.2); border-radius: 4px; padding: 6px; cursor: pointer; }
+.locate img { width: 24px; display: block; }
+.pinDot span { display: block; width: 22px; height: 22px; border-radius: 50%; border: 3px solid white; box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+
+/* pin form (inside popup) */
+.newPinForm { display: flex; flex-direction: column; gap: 6px; min-width: 220px; }
+.newPinTopBar { font-weight: bold; font-size: 16px; }
+.newPinForm label { font-size: 13px; color: #555; }
+.newPinForm input, .newPinForm select { padding: 6px; font-size: 14px; }
+.formButtons { display: flex; justify-content: flex-end; align-items: center; margin-top: 6px; }
+.formButtons .linkButton { padding: 6px 12px; }
+
+/* resources */
+.resources { max-width: 640px; margin: 0 auto; padding: 24px 20px 60px; }
+.resource-header { font-family: Raleway, sans-serif; }
+.emergencyList { list-style: none; padding: 0; }
+.emergencyList li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #ddd; font-size: 18px; }
+.emergencyList a { color: var(--accent); font-weight: bold; text-decoration: none; }
+.note { color: #777; font-size: 14px; }
+.tips li { margin-bottom: 8px; line-height: 22px; }
+
+@media (max-width: 800px) {
+  .home { flex-direction: column; height: auto; }
+  .map { order: 1; height: 55vh; flex: none; }
+  .sideBar { order: 2; width: 100%; min-width: 0; }
+}
