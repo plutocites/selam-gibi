@@ -26,10 +26,11 @@ export const strings = {
     'type.active_spot': 'Active late-night spot',
     resourcesTitle: 'Safety resources',
     emergencyHeading: 'Emergency numbers',
-    emergencyNote: 'Please confirm these numbers are current before publishing the app.',
     police: 'Police',
     ambulance: 'Ambulance',
     fire: 'Fire',
+    genderbasedviolence: 'Gender-based violence',
+    womanslegalaid: "Women's legal aid",
     tipsHeading: 'Walking safely at night',
     tips: [
       'Stay on busy, lit main roads even if the shortcut is shorter.',

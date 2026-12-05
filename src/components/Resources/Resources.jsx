@@ -7,6 +7,8 @@ const NUMBERS = [
   { key: 'police', number: '991' },
   { key: 'ambulance', number: '907' },
   { key: 'fire', number: '939' },
+  { key: 'genderbasedviolence', number: '7711' },
+  { key: 'womanslegalaid', number: '6388' },
 ]
 
 export const Resources = () => (
