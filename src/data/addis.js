@@ -24,7 +24,7 @@ export const PIN_TYPES = {
 
 // Illustrative demo pins placed near landmarks. Not real reports.
 export const SEED_PINS = [
-  { id: 'seed-1', type: 'no_streetlight', description: 'Streetlight out on the side street behind the main road', latitude: 8.9942, longitude: 38.7885, seed: true },
+  { id: 'seed-1', type: 'situation', description: 'ዱርዬ ይበዛል', latitude: 8.9942, longitude: 38.7885, seed: true },
   { id: 'seed-2', type: 'open_trench', description: 'Open trench from roadwork, narrow gap on the left', latitude: 9.0188, longitude: 38.7992, seed: true },
   { id: 'seed-3', type: 'isolated', description: 'Quiet cobble stretch, few people after 9pm', latitude: 9.0115, longitude: 38.7452, seed: true },
   { id: 'seed-4', type: 'active_spot', description: '24-hour pharmacy and open cafe, well lit', latitude: 8.9962, longitude: 38.7858, seed: true },
