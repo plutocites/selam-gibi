@@ -57,3 +57,43 @@
   .map { order: 1; height: 55vh; flex: none; }
   .sideBar { order: 2; width: 100%; min-width: 0; }
 }
+
+.escape-call-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+
+  background-color: #dc2626;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+  padding: 14px 22px;
+
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+
+  transition: background-color 0.2s ease;
+}
+
+.escape-call-button:hover {
+  background-color: #b91c1c;
+}
+
+.escape-call-button:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .escape-call-button {
+    bottom: 18px;
+    right: 16px;
+    padding: 15px 20px;
+  }
+}

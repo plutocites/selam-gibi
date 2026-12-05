@@ -1,0 +1,35 @@
+.ec-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 6000; display: flex; align-items: center; justify-content: center; padding: 16px; font-family: 'Noto Sans Ethiopic', Nyala, Ebrima, system-ui, sans-serif; }
+.ec-phone { width: 340px; height: 620px; max-height: 100%; background: #111827; color: white; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+
+.ec-setup { padding: 28px 24px; display: flex; flex-direction: column; gap: 8px; height: 100%; justify-content: center; }
+.ec-setup h2 { margin: 0 0 8px; }
+.ec-setup label { font-size: 13px; color: #9ca3af; margin-top: 6px; }
+.ec-setup select { padding: 10px; font-size: 15px; border-radius: 6px; border: none; }
+.ec-center { align-items: center; text-align: center; }
+.ec-big-number { font-size: 80px; font-weight: bold; color: #fbbf24; }
+
+.ec-primary { margin-top: 16px; padding: 14px; font-size: 17px; font-weight: bold; color: white; background: #2563eb; border: none; border-radius: 10px; cursor: pointer; }
+.ec-link { background: none; border: none; color: #9ca3af; text-decoration: underline; cursor: pointer; font-size: 14px; padding: 10px; align-self: center; }
+
+.ec-call { display: flex; flex-direction: column; justify-content: space-between; height: 100%; padding: 36px 20px 40px; }
+.ec-top { text-align: center; }
+.ec-status { color: #9ca3af; font-size: 15px; }
+.ec-avatar { width: 96px; height: 96px; border-radius: 50%; background: #374151; margin: 20px auto 14px; display: flex; align-items: center; justify-content: center; font-size: 42px; }
+.ec-name { font-size: 28px; font-weight: bold; }
+.ec-number { color: #9ca3af; margin-top: 4px; }
+
+.ec-captions { background: rgba(255,255,255,.08); border-radius: 12px; padding: 14px 16px; font-size: 18px; line-height: 28px; text-align: center; }
+.ec-captions p { margin: 0; }
+.ec-captions .ec-note { margin-top: 10px; font-size: 12px; line-height: 16px; color: #fbbf24; }
+
+.ec-buttons { display: flex; justify-content: space-around; }
+.ec-round { border: none; color: white; font-size: 15px; font-weight: bold; width: 92px; height: 92px; border-radius: 50%; cursor: pointer; }
+.ec-wide { width: 100%; border-radius: 40px; height: 56px; }
+.ec-decline { background: #dc2626; }
+.ec-accept { background: #16a34a; animation: ec-pulse 1.2s infinite; }
+@keyframes ec-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+@media (max-width: 500px) {
+  .ec-overlay { padding: 0; }
+  .ec-phone { width: 100%; height: 100%; border-radius: 0; }
+}

@@ -1,3 +1,4 @@
+import { EscapeCall } from './components/EscapeCall/EscapeCall'
 import React, { useState } from 'react'
 import { Routes, Route, BrowserRouter } from 'react-router-dom'
 import { Map } from './components/Map/Map'
@@ -6,6 +7,7 @@ import { Resources } from './components/Resources/Resources'
 import * as pinStore from './lib/pinStore'
 
 export const App = () => {
+  const [escapeOpen, setEscapeOpen] = useState(false)
   const [pins, setPins] = useState(() => pinStore.loadPins())
   const [highlightedPinId, setHighlightedPinId] = useState()
   const [focus, setFocus] = useState(null) // { lat, lng, zoom, key }
@@ -16,6 +18,16 @@ export const App = () => {
 
   return (
     <div className="App">
+<button
+  className="escape-call-button"
+  onClick={() => setEscapeOpen(true)}
+>
+  Escape call
+</button>
+
+{escapeOpen && (
+  <EscapeCall onClose={() => setEscapeOpen(false)} />
+)}
       <BrowserRouter>
         <Routes>
           <Route
